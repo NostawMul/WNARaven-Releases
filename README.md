@@ -5,8 +5,10 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 1.7.5 adds a **Count eligible items** button for Refining, improves
-All Skill-first saves, and records observed Samsara XP consumption and levels lost.
+Version 1.8.0 adds the **Nebula explorer**. Browse class-specific effects at
+max rank or compare lower ranks, and read your character’s observed ranks.
+It also includes Totem skill profiles, Smart Recycle gear locks, Samsara
+follow-up attempts, and a Sunday Demon Invasion fix.
 
 Open [Releases](https://github.com/NostawMul/WNARaven-Releases/releases) and download
 the `WNARaven-…-windows-x64.zip` asset. Extract the complete ZIP into its own folder
