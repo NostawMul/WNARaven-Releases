@@ -5,9 +5,8 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 1.8.2 adds bounded retries for login hangs during Auto reconnect and
-shows when a character reaches gameplay. It also lets **Six Realm Maze** resume
-after a foreground activity clears.
+Version 1.8.3 fixes **Solo 3v3** requeuing between matches and lets
+**Six Realm Maze** exit when the game confirms the map is cleared.
 
 Open [Releases](https://github.com/NostawMul/WNARaven-Releases/releases) and download
 the `WNARaven-…-windows-x64.zip` asset. Extract the complete ZIP into its own folder
