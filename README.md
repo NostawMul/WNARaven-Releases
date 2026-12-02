@@ -5,10 +5,9 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 1.8.0 adds the **Nebula explorer**. Browse class-specific effects at
-max rank or compare lower ranks, and read your character’s observed ranks.
-It also includes Totem skill profiles, Smart Recycle gear locks, Samsara
-follow-up attempts, and a Sunday Demon Invasion fix.
+Version 1.8.2 adds bounded retries for login hangs during Auto reconnect and
+shows when a character reaches gameplay. It also lets **Six Realm Maze** resume
+after a foreground activity clears.
 
 Open [Releases](https://github.com/NostawMul/WNARaven-Releases/releases) and download
 the `WNARaven-…-windows-x64.zip` asset. Extract the complete ZIP into its own folder
