@@ -5,8 +5,10 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 1.8.4 lets **Gift Codes** run in parallel across available characters
-and explains what each character is waiting on or why it stopped.
+Version 1.8.6 adds **Primeval refining** options and a suggested 5,000-stone
+cushion for recycle preparation. It also improves **same-map farming teams**
+and **3v3 skill profiles**, and fixes stalls in **Auto Forest** and
+**Six Realm Maze**.
 
 Open [Releases](https://github.com/NostawMul/WNARaven-Releases/releases) and download
 the `WNARaven-…-windows-x64.zip` asset. Extract the complete ZIP into its own folder
