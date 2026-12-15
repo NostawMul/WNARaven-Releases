@@ -5,9 +5,9 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 1.8.7 updates the **Primeval refining** defaults, explains the gear
-level needed for a second HP Amp row, and adds more detail to **launch
-failure reports**.
+Version 1.8.8 improves scaling in visible emulator windows, reapplies saved
+**3v3 skill profiles** across match transitions, and clarifies automatic
+teammate joining.
 
 Open [Releases](https://github.com/NostawMul/WNARaven-Releases/releases) and download
 the `WNARaven-…-windows-x64.zip` asset. Extract the complete ZIP into its own folder
