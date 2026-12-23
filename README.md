@@ -5,9 +5,11 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 1.8.8 improves scaling in visible emulator windows, reapplies saved
-**3v3 skill profiles** across match transitions, and clarifies automatic
-teammate joining.
+Version 2.0.1 improves Gallery recovery after 3v3, protects Battle of the Gods
+matches and moves session controls below character progress. Collect Dailies
+now checks equipped runes and totems before recycling spares.
+Open Main → Week Planner to take the tour, preview recommended schedules
+and track Daily and Weekly chests across your characters.
 
 Open [Releases](https://github.com/NostawMul/WNARaven-Releases/releases) and download
 the `WNARaven-…-windows-x64.zip` asset. Extract the complete ZIP into its own folder
