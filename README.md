@@ -5,9 +5,10 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.0.1 improves Gallery recovery after 3v3, protects Battle of the Gods
-matches and moves session controls below character progress. Collect Dailies
-now checks equipped runes and totems before recycling spares.
+Version 2.1.0 adds Xmas Carnival quest tracking, optional automatic collection
+of earned individual Golden Keys, private Realm of Time fast travel,
+Guard Tournament farming protection and improved Away reports.
+Check the route and maximum Conquest cost before starting a run.
 Open Main → Week Planner to take the tour, preview recommended schedules
 and track Daily and Weekly chests across your characters.
 
