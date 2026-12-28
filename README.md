@@ -5,7 +5,7 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.2.2 pauses competing activities during Peak fights. In **Inventory**, choose **Boxes only** and right-click a box to preview nested rewards without using it.
+Version 2.2.3 adds Inventory → Equipped and Forge, a 3v3 rating summary in Week Planner → Reports, and a current position marker in Shadow Forest. Gallery Farm rechecks temporary Idle ownership changes.
 
 To schedule Spirit Realm, follow these steps. Save a route in **Info → Realm Map**, then enable **Toggles → Spirit Realm**.
 Open Main → Week Planner to take the tour, preview recommended schedules
