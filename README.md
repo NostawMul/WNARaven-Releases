@@ -5,10 +5,7 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.1.0 adds Xmas Carnival quest tracking, optional automatic collection
-of earned individual Golden Keys, private Realm of Time fast travel,
-Guard Tournament farming protection and improved Away reports.
-Check the route and maximum Conquest cost before starting a run.
+Version 2.2.0 adds Inventory for online characters, saved Spirit Realm runs, a read-only Auto Realm preview and new Event Quest tools. Review whole stacks before transferring items between bag and chest.
 Open Main → Week Planner to take the tour, preview recommended schedules
 and track Daily and Weekly chests across your characters.
 
