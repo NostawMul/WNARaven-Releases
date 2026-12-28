@@ -5,7 +5,7 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.2.0 adds Inventory for online characters, saved Spirit Realm runs, a read-only Auto Realm preview and new Event Quest tools. Review whole stacks before transferring items between bag and chest.
+Version 2.2.1 adds scheduled Spirit Realm routes, faster Gallery Farm recovery and Inventory shortcuts for Quick Refine and Recycler. Save a route in **Info → Realm Map**, then enable **Toggles → Spirit Realm**.
 Open Main → Week Planner to take the tour, preview recommended schedules
 and track Daily and Weekly chests across your characters.
 
