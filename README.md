@@ -5,7 +5,9 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.2.1 adds scheduled Spirit Realm routes, faster Gallery Farm recovery and Inventory shortcuts for Quick Refine and Recycler. Save a route in **Info → Realm Map**, then enable **Toggles → Spirit Realm**.
+Version 2.2.2 pauses competing activities during Peak fights. In **Inventory**, choose **Boxes only** and right-click a box to preview nested rewards without using it.
+
+To schedule Spirit Realm, follow these steps. Save a route in **Info → Realm Map**, then enable **Toggles → Spirit Realm**.
 Open Main → Week Planner to take the tour, preview recommended schedules
 and track Daily and Weekly chests across your characters.
 
