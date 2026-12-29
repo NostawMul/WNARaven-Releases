@@ -5,9 +5,9 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.4.0 adds **Server** rankings, rival tracking and equipment comparisons. Inspect a player and choose **Compare with my equipment → All gear** to find the pieces behind a stat gap. Review spending in **Refining → Forge history** and monitor CPU, memory and storage in **Settings → App**.
+Version 2.4.1 updates **Character → Maps & routes**. Follow reachable paths in Shadow Forest, find your next saved move in Spirit Realm and see connected ranks in Nebula. Standard Adventure Boss checks now avoid the half-hour mark and yield to scheduled Demon entry.
 
-To schedule Spirit Realm, follow these steps. Save a route in **Info → Realm Map**, then enable **Toggles → Spirit Realm**.
+To schedule Spirit Realm, save a route in **Maps & routes → Spirit Realm**, then enable **Toggles → Spirit Realm**.
 Open Play → Week Planner to take the tour, preview recommended schedules
 and track Daily and Weekly chests across your characters.
 
