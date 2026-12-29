@@ -5,17 +5,30 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.4.1 updates **Character → Maps & routes**. Follow reachable paths in Shadow Forest, find your next saved move in Spirit Realm and see connected ranks in Nebula. Standard Adventure Boss checks now avoid the half-hour mark and yield to scheduled Demon entry.
+Version 2.4.2 adds character discovery across servers, a six-step illustrated tutorial and a preview of items matching your Smart Recycle filters. Daily rune disassembly defaults off, including for existing characters. Review **Settings → Game → Daily → Runes and totems** before your next collection.
 
-To schedule Spirit Realm, save a route in **Maps & routes → Spirit Realm**, then enable **Toggles → Spirit Realm**.
-Open Play → Week Planner to take the tour, preview recommended schedules
-and track Daily and Weekly chests across your characters.
+Use a Windows x64 PC with Google Chrome installed. Download the **Windows x64 ZIP** from the [latest release](https://github.com/NostawMul/WNARaven-Releases/releases/latest). No GitHub account is required. Choose **Extract All** and run `WNARaven.exe` inside the extracted folder. Keep the DLLs and `data` folder beside it.
 
-Open [Releases](https://github.com/NostawMul/WNARaven-Releases/releases) and download
-the `WNARaven-…-windows-x64.zip` asset. Extract the complete ZIP into its own folder
-and run `WNARaven.exe`. Keep the DLLs and `data` folder together with the executable.
-No GitHub account is required. [Latest release](https://github.com/NostawMul/WNARaven-Releases/releases/latest)
-includes the Windows ZIP, full changelog, SHA-256 checksum and updater metadata.
+## Start with one character
+
+1. Close other game sessions using this login. In **Accounts → Add account**, enter your game login and password, then choose **Find my characters**. Keep your credentials out of chat and screenshots.
+2. Tick your character’s name. Use **Show characters** to check another server. Look for **Returned to** followed by the original server. If it can’t be restored, reselect it in the game before starting.
+3. Choose **Review selection → Import**. Select **Start session** on a portrait. Wait for **Online** and verify the name and server.
+
+For a visual walkthrough, open **Guide → Start tutorial**. For manual setup, use the exact in-game server name and match **Left**, **Middle** or **Right** to the selection screen.
+
+**After a server merge**, keep any working profile. If the wrong character opens, close that session. Use the portrait gear to check **Login & reconnect** for the server and **Character & emulator** for the slot. Save changes and start again.
+
+For another slot on the same login and server, use **Add character**. For a different login or server, use **Add account**.
+
+## Pick a next step
+
+- **Idle** — choose a zone in **Settings → Game → Idle**, save and enable **Idle** on the character.
+- **Gallery Farm** — use **Quick Start** to preview a route for the rewards you want.
+- **Week Planner** — select **Take tour** before adding a schedule. Check server time. Review spending and recycling in **Settings → Game → Daily** before using the full **Run Once → Daily** routine.
+- **Spirit Realm** — save a route in **Maps & routes → Spirit Realm** before enabling **Toggles → Spirit Realm**.
+
+Open **Guide** for offline instructions. The **?** beside an action opens the relevant topic.
 
 ## In-app updates
 
