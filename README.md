@@ -5,7 +5,7 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.4.2 adds character discovery across servers, a six-step illustrated tutorial and a preview of items matching your Smart Recycle filters. Daily rune disassembly defaults off, including for existing characters. Review **Settings → Game → Daily → Runes and totems** before your next collection.
+Version 2.4.3 brings back **Claim All Dailies** in Accounts and adds **Setup check** for character and schedule issues. Choose a Sunday Demon wave and watch for both Devil openings. Refining now explains why an item was kept and offers a per-run choice for preset-protected gear.
 
 Use a Windows x64 PC with Google Chrome installed. Download the **Windows x64 ZIP** from the [latest release](https://github.com/NostawMul/WNARaven-Releases/releases/latest). No GitHub account is required. Choose **Extract All** and run `WNARaven.exe` inside the extracted folder. Keep the DLLs and `data` folder beside it.
 
