@@ -5,7 +5,7 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.4.3 brings back **Claim All Dailies** in Accounts and adds **Setup check** for character and schedule issues. Choose a Sunday Demon wave and watch for both Devil openings. Refining now explains why an item was kept and offers a per-run choice for preset-protected gear.
+Version 2.4.4 adds **Settings → App → Sessions → Display layout** for monitor selection and a timed layout preview. Review page defaults before saving and see each character’s active or paused target in **Gallery Farm**.
 
 Use a Windows x64 PC with Google Chrome installed. Download the **Windows x64 ZIP** from the [latest release](https://github.com/NostawMul/WNARaven-Releases/releases/latest). No GitHub account is required. Choose **Extract All** and run `WNARaven.exe` inside the extracted folder. Keep the DLLs and `data` folder beside it.
 
