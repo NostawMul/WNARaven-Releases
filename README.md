@@ -5,7 +5,7 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.4.5 adds per-character readiness checks for Path and Altar. Preview Spirit Realm routes on low stamina, review shared settings before resetting them and see fewer false warnings in Away Mode.
+Version 2.4.6 adds Fully automatic routing in **Accounts → Toggles → Spirit Realm**. Choose a Spirit Realm Altar goal before the final boss, or keep your saved route. Hover over a question mark for a quick explanation and click for the Guide. Away Mode now separates overlapping starts from routine checks.
 
 Use a Windows x64 PC with Google Chrome installed. Download the **Windows x64 ZIP** from the [latest release](https://github.com/NostawMul/WNARaven-Releases/releases/latest). No GitHub account is required. Choose **Extract All** and run `WNARaven.exe` inside the extracted folder. Keep the DLLs and `data` folder beside it.
 
