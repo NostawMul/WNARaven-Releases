@@ -5,7 +5,7 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.4.4 adds **Settings → App → Sessions → Display layout** for monitor selection and a timed layout preview. Review page defaults before saving and see each character’s active or paused target in **Gallery Farm**.
+Version 2.4.5 adds per-character readiness checks for Path and Altar. Preview Spirit Realm routes on low stamina, review shared settings before resetting them and see fewer false warnings in Away Mode.
 
 Use a Windows x64 PC with Google Chrome installed. Download the **Windows x64 ZIP** from the [latest release](https://github.com/NostawMul/WNARaven-Releases/releases/latest). No GitHub account is required. Choose **Extract All** and run `WNARaven.exe` inside the extracted folder. Keep the DLLs and `data` folder beside it.
 
