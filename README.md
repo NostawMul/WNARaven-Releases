@@ -5,7 +5,7 @@ The application source is maintained separately in a private repository.
 
 ## Download
 
-Version 2.4.7 shows which characters started Claim All Dailies and tracks online reward confirmations in **Week Planner → Timed rewards**. Spirit Realm can resume after verified manual progress or a confirmed Altar activation.
+Version 2.4.8 protects Primeval gear with either **Keep** option. For automatic refunds without extra rolls, select **Recycle if eligible, otherwise keep and continue** in Refining. Fully automatic Spirit Realm can resume after manual movement. Normal and Hard Path now explain which teammate check failed.
 
 Use a Windows x64 PC with Google Chrome installed. Download the **Windows x64 ZIP** from the [latest release](https://github.com/NostawMul/WNARaven-Releases/releases/latest). No GitHub account is required. Choose **Extract All** and run `WNARaven.exe` inside the extracted folder. Keep the DLLs and `data` folder beside it.
 
